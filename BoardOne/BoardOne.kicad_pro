@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "Final_Project.kicad_pro",
+    "filename": "BoardOne.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -656,7 +656,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "Final_Project.kicad_sch",
+        "filename": "BoardOne.kicad_sch",
         "name": "Root",
         "uuid": "5d940520-23bd-450e-bafb-18e444947eca"
       }
